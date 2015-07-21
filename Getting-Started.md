@@ -9,58 +9,60 @@ During the first run, you will be prompted to agree to the Android SDK license, 
 
 If you'd like to run QARK in scriptable mode, you can view the options available by using the -h option.
 
+***
+
 ### Scriptable mode
 For example:
-python ~/Documents/qark/qark.py -h
+> python ~/Documents/qark/qark.py -h
 
-usage: qark.py [-h] [-s int] [-m MANIFEST] [-p APKPATH]
-               [-a AUTODETECT | -c CODEPATH] [-e EXPLOIT] [-d DEBUGLEVEL] [-v]
-               [-r REPORTDIR] [-t ACCEPTTERMS | -b BASESDK]
+> usage: qark.py [-h] [-s int] [-m MANIFEST] [-p APKPATH]
+>                [-a AUTODETECT | -c CODEPATH] [-e EXPLOIT] [-d DEBUGLEVEL] [-v]
+>                [-r REPORTDIR] [-t ACCEPTTERMS | -b BASESDK]
 
-QARK - Andr{o}id Source Code Analyzer and Exploitation Tool
+> QARK - Andr{o}id Source Code Analyzer and Exploitation Tool
 
-optional arguments:
-  -h, --help            show this help message and exit
+> optional arguments:
+>   -h, --help            show this help message and exit
 
-Required:
-  -t ACCEPTTERMS, --acceptterms ACCEPTTERMS
-                        Automatically accept terms and conditions when
-                        downloading Android SDK
-  -b BASESDK, --basesdk BASESDK
-                        Specify the full path to the root directory of the
-                        Android SDK
+> Required:
+>   -t ACCEPTTERMS, --acceptterms ACCEPTTERMS
+>                         Automatically accept terms and conditions when
+>                         downloading Android SDK
+>   -b BASESDK, --basesdk BASESDK
+>                         Specify the full path to the root directory of the
+>                         Android SDK
 
-Mode:
-  -s int, --source int  1 if you have an APK, 2 if you want to specify the
-                        source selectively
+> Mode:
+>   -s int, --source int  1 if you have an APK, 2 if you want to specify the
+>                         source selectively
 
-When --source=2:
-  -m MANIFEST, --manifest MANIFEST
-                        Enter the full path to the manifest file. Required
-                        only when --source==2
-  -a AUTODETECT, --autodetectcodepath AUTODETECT
-                        AutoDetect java source code path based of the path
-                        provided for manifest. 1=autodetect, 0=specify
-                        manually
-  -c CODEPATH, --codepath CODEPATH
-                        Enter the full path to the root folder containing java
-                        source. Required only when --source==2
+> When --source=2:
+>   -m MANIFEST, --manifest MANIFEST
+>                         Enter the full path to the manifest file. Required
+>                         only when --source==2
+>   -a AUTODETECT, --autodetectcodepath AUTODETECT
+>                         AutoDetect java source code path based of the path
+>                         provided for manifest. 1=autodetect, 0=specify
+>                         manually
+>   -c CODEPATH, --codepath CODEPATH
+>                         Enter the full path to the root folder containing java
+>                         source. Required only when --source==2
 
-When --source=1:
-  -p APKPATH, --pathtoapk APKPATH
-                        Enter the full path to the APK file. Required only
-                        when --source==1
+> When --source=1:
+>   -p APKPATH, --pathtoapk APKPATH
+>                         Enter the full path to the APK file. Required only
+>                         when --source==1
 
-Optional:
-  -e EXPLOIT, --exploit EXPLOIT
-                        1 To generate ADB commands for exploitation, 2 To
-                        generate a targeted exploit APK
-  -d DEBUGLEVEL, --debug DEBUGLEVEL
-                        Debug Level. 10=Debug, 20=INFO, 30=Warning, 40=Error
-  -v, --version         Print version info
-  -r REPORTDIR, --reportdir REPORTDIR
-                        Specify full path for output report directory.
-                        Defaults to /report
+> Optional:
+>   -e EXPLOIT, --exploit EXPLOIT
+>                         1 To generate ADB commands for exploitation, 2 To
+>                         generate a targeted exploit APK
+>   -d DEBUGLEVEL, --debug DEBUGLEVEL
+>                         Debug Level. 10=Debug, 20=INFO, 30=Warning, 40=Error
+>   -v, --version         Print version info
+>   -r REPORTDIR, --reportdir REPORTDIR
+>                         Specify full path for output report directory.
+>                         Defaults to /report
 
 ### Interactive mode
 If you prefer to use QARK in interactive mode, you'll initially be presented with two options:
