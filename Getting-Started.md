@@ -139,7 +139,8 @@ Please remove any previous installations of QARK's exploit APK, ensure your devi
 If anything fails with the installation, you should be able to find the exploit APK here: /qark/build/QARK/app/build/outputs/apk/app-debug.apk
 
 #Exploit APK
-The exploit APK has several components
+The exploit APK has several components:
+
 1. File browser - Allows for browsing of the device file system. Currently is not use root permissions, since we're primarily concerned with protecting non-rooted devices. We may expand this capability in the future.
 
 2. Broadcast Intent Sniffer - Allows for snooping of any unprotected Broadcast Intents sent on the device
