@@ -114,8 +114,44 @@ Included in these are:
 * Locating content providers for manual review
 * Locating use of grantUriPermissions which allows access to any Content Provider path
 
+#Exploitation
+Once the scanning completes, you will be presented with an exploit menu to attempt verification of found issues, whenever it is possible.
+```
+For the potential vulnerabilities, do you want to:
+[1] View / Execute ADB Exploit Commands
+[2] Create a custom APK for exploitation
+[3] Exit
+Enter your choice:
+```
 
+Choosing option 1) will simply display the _adb_ commands necessary to exploit issues, when they are exploitable in this manner. This is simply to verify the findings and possibly useful to share with developers or for better understanding of what is going on under the hood.
 
+Choosing option 2) will start the process of creating an APK specifically designed to exploit the vulnerabilities discovered in the scanning phase. It also embeds some useful tools which can be used either for further exploration or as a general testing tool. See the exploit APK section for more details.
 
+Again, prior to proceeding, if you want to deploy the APK to your device, you should connect it, ensure debugging is enabled and that you have permanently trusted the computer QARK is running on.
+
+When prompted, and you have completed the above, enter Y and press Enter. Press Enter again if everything is setup properly.
+```
+Do you want to install this to your device? (y/n)
+
+Please remove any previous installations of QARK's exploit APK, ensure your device is connected, unlocked, debugging is enabled and you accepted the connection prompt, then press any key to continue
+```
+If anything fails with the installation, you should be able to find the exploit APK here: /qark/build/QARK/app/build/outputs/apk/app-debug.apk
+
+#Exploit APK
+The exploit APK has several components
+1. File browser - Allows for browsing of the device file system. Currently is not use root permissions, since we're primarily concerned with protecting non-rooted devices. We may expand this capability in the future.
+
+2. Broadcast Intent Sniffer - Allows for snooping of any unprotected Broadcast Intents sent on the device
+
+3. Intent Sender - This allows for sending of arbitrary Intents. The initial view will be populated with customized Intents, listed by the android:action name from the AndroidManifest.xml file, to test exploiting discovered vulnerabilities. Clicking on one of the listed Intents will display the specifics of the Intent, including the component being attacked, the android:action and fields to enter any Intent Extra values for any of the keys located, where you can enter any desired values.
+
+The menu in the upper right-hand corner will open to "Add a new Intent", which allows you to specify all the necessary values including Component Name, Package Name, Intent Action - drop down gives standard actions, Data, Intent Category, Intent Flags and Intent Extras as a Key/Value pair. The plus sign button will allow for entering several Intent Extras. Clicking Next will allow you specify what the Intent is intended to do. Once configured, click SEND INTENT. You may need to observe the behavior of the target application, depending on what is being exploited, to determine what, if any actions are taken as a result of the Intent sent.
+
+The Exploit Exported Activities option will list any Activities exported from an application. Clicking any of these will launch the Activity and if any result is returned, it will be displayed in the exploit APK, to aid in looking for any data exfiltration type of vulnerabilities.
+
+The Tap Jacking Exploit option will list any exported Activities, which can be launched by another application, since this is generally required for a malicious application to attack yours, as it needs an active UI element available to operate on. Once the Activity is started, you will see a transparent overlay on the application, which allows you to verify the UI elements are still active (tap-able). Note that an attacker would actually be overlaying an opaque screen on top of your application to trick a user into unwittingly operating it, not a transparent one. The tap jacking overlay is timed, so you will see it exit after a brief period. We are considering extending this, but left it as-is for now, since it is annoying to have to kill the app to get back to the exploit APK.
+
+We are currently working on additional modules, so check back here frequently for updated code. This project is under active development, so there are many more fun things to come. We hope you will find it useful and if you're capable, please feel free to contribute back in anyway you can, even if it's just getting the word out about QARK!
 
 
