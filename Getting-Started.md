@@ -1,4 +1,7 @@
-#Where to start
+#Quick start
+If you're impatient, simply download QARK, then run python qark.py from a computer using Python 2.x.
+
+#Getting started
 We have tried our best to make QARK as simple to use as possible. In case you're having any issues, the following walkthrough should resolve any questions you have.
 
 First and foremost, the only prerequisite is having Python 2.x installed, which we will not cover here.
