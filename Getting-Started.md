@@ -1,4 +1,4 @@
-## Where to start
+#Where to start
 We have tried our best to make QARK as simple to use as possible. In case you're having any issues, the following walkthrough should resolve any questions you have.
 
 First and foremost, the only prerequisite is having Python 2.x installed, which we will not cover here.
@@ -11,7 +11,7 @@ If you'd like to run QARK in scriptable mode, you can view the options available
 
 ***
 
-### Scriptable mode
+## Scriptable mode
 For example:
  python ~/Documents/qark/qark.py -h
 ```
@@ -64,7 +64,7 @@ For example:
                          Specify full path for output report directory.
                          Defaults to /report
 ```
-### Interactive mode
+## Interactive mode
 If you prefer to use QARK in interactive mode, you'll initially be presented with two options:
 ```                                                
 INFO - Initializing...
@@ -78,24 +78,24 @@ Do you want to examine:
 ```
 Choose option 1) to examine a pre-built (non-obfuscated APK) or option 2) to examine an Android project (no spaces in the paths please). QARK will work best if all the imported classes are included in the path specified for the project, otherwise it will log when it reaches a dead end.
 
-## APK decompiling
+# APK decompiling
 If you chose option 1 above, QARK will attempt to return the APK to it's original Java, but unfortunately, this process is imperfect, due to limitations of the decompilers. To somewhat counteract the decompiler flaws, we make multiple decompilers attempt the process simultaneously and merge the results, to provide the best results possible.
 
 Once the files are decompiled, the process under the hood is the same as if you started from source.
 
 If you chose the APK option, you will next be presented with options to either specify a path (no spaces in the path please) or pull the APK directly from a device. Before choosing option 2), ensure your device is connected, with debugging enabled and that you have configured it to permanently trust the computer you're running QARK from. Once ready, choose option 2) and press Enter. QARK will present a list of all APKs it found on your device in a numbered menu format. Simply locate the number that corresponds with the APK you want to test, enter the number and press Enter.
 
-### Viewing the Attack Surface
+# Viewing the Attack Surface
 Once the APK has been examined, you should see and option to view the AndroidManifest.xml. This is simply provided for convenience, to allow manual inspect, all found issues will be reported on the next screen.
 
-###Static Code Analysis
+#Static Code Analysis
 After the AndroidManifest.xml file is parsed, the decompilers run. QARK will show status bars for each of the decompilers. If you one is stalled for too long, or you're just too impatient, you can press C to continue as-is, but we recommend allowing time for at least 2 of the decompilers to finish. Once QARK finishes decompiling, it will show statistics on how many files were corrupted and how many were recovered. Press Enter to continue.
 
 At this point, QARK will automatically parse all the Java files which are directly exposed via configurations in the AndroidManifest.xml file. It is looking for ways a malicious application could communicate with yours to either extract information, injection malicious payloads or invoke sensitive APIs to abuse your apps' functionality.
 
 Next, QARK will run several modules specifically designed to perform several specific vulnerability checks.
 
-###Vulnerability Modules
+#Vulnerability Modules
 Included in these are:
 * Reviewing all WebView configurations for potential issues
 * Searching for all Broadcast Intents sent
