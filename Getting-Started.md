@@ -151,6 +151,6 @@ The exploit APK has several components:
 
 5. The Tap Jacking Exploit option will list any exported Activities, which can be launched by another application, since this is generally required for a malicious application to attack yours, as it needs an active UI element available to operate on. Once the Activity is started, you will see a transparent overlay on the application, which allows you to verify the UI elements are still active (tap-able). Note that an attacker would actually be overlaying an opaque screen on top of your application to trick a user into unwittingly operating it, not a transparent one. The tap jacking overlay is timed, so you will see it exit after a brief period. We are considering extending this, but left it as-is for now, since it is annoying to have to kill the app to get back to the exploit APK.
 
-We are currently working on additional modules, so check back here frequently for updated code. This project is under active development, so there are many more fun things to come. We hope you will find it useful and if you're capable, please feel free to contribute back in anyway you can, even if it's just getting the word out about QARK!
+We are currently working on additional modules, so check back here frequently for updated code. This project is under active development, so there are many more fun things to come. We hope you will find it useful and please feel free to contribute back in anyway you can, even if it's just getting the word out about QARK!
 
 
