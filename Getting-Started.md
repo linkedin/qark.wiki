@@ -65,14 +65,14 @@ Optional:
 ### Interactive mode
 If you prefer to use QARK in interactive mode, you'll initially be presented with two options:
                                                  
-INFO - Initializing...
-INFO - Identified Android SDK installation from a previous run.
-INFO - Initializing QARK
+`INFO - Initializing...`
+`INFO - Identified Android SDK installation from a previous run.`
+`INFO - Initializing QARK`
 
 
-Do you want to examine:
-[1] APK
-[2] Existing Java source code
+`Do you want to examine:`
+`[1] APK`
+`[2] Existing Java source code`
 
 Choose option 1) to examine a pre-built (non-obfuscated APK) or option 2) to examine an Android project (no spaces in the paths please). QARK will work best if all the imported classes are included in the path specified for the project, otherwise it will log when it reaches a dead end.
 
