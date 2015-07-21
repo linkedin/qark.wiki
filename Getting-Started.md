@@ -13,14 +13,6 @@ If you'd like to run QARK in scriptable mode, you can view the options available
 For example:
 python ~/Documents/qark/qark.py -h
 
-  ______           ___      .______       __  ___ 
- /  __  \         /   \     |   _  \     |  |/  / 
-|  |  |  |       /  ^  \    |  |_)  |    |  '  /  
-|  |  |  |      /  /_\  \   |      /     |    <   
-|  `--'  '--.  /  _____  \  |  |\  \----.|  .  \  
- \_____\_____\/__/     \__\ | _| `._____||__|\__\ 
-                                                  
-
 usage: qark.py [-h] [-s int] [-m MANIFEST] [-p APKPATH]
                [-a AUTODETECT | -c CODEPATH] [-e EXPLOIT] [-d DEBUGLEVEL] [-v]
                [-r REPORTDIR] [-t ACCEPTTERMS | -b BASESDK]
@@ -72,15 +64,7 @@ Optional:
 
 ### Interactive mode
 If you prefer to use QARK in interactive mode, you'll initially be presented with two options:
-
-  ______           ___      .______       __  ___ 
- /  __  \         /   \     |   _  \     |  |/  / 
-|  |  |  |       /  ^  \    |  |_)  |    |  '  /  
-|  |  |  |      /  /_\  \   |      /     |    <   
-|  `--'  '--.  /  _____  \  |  |\  \----.|  .  \  
- \_____\_____\/__/     \__\ | _| `._____||__|\__\ 
-                                                  
-
+                                                 
 INFO - Initializing...
 INFO - Identified Android SDK installation from a previous run.
 INFO - Initializing QARK
