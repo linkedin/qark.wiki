@@ -141,7 +141,7 @@ If anything fails with the installation, you should be able to find the exploit 
 #Exploit APK
 The exploit APK has several components:
 
-1. File browser - Allows for browsing of the device file system. Currently is not use root permissions, since we're primarily concerned with protecting non-rooted devices. We may expand this capability in the future.
+1. File browser - Allows for browsing of the device file system. Currently this does not make use of root permissions, since we're primarily concerned with protecting non-rooted devices. We may expand this capability in the near future.
 
 2. Broadcast Intent Sniffer - Allows for snooping of any unprotected Broadcast Intents sent on the device
 
