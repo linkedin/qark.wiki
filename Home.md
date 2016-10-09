@@ -15,7 +15,7 @@ If you're an Android application security enthusiast, would like to alert us to 
 Currently QARK only supports OSX/*nix (Windows support planned) and the sole requirement is Python 2.x, as we attempted to handle the rest for you.
 
 Running QARK as a build step in Jenkins requires increasing the memory allocated to the JVM.
-Change the value of JAVA_ARGS="-Xmx<mem_size>m" in /etc/default/jenkins to a value greater than 1024 (4096 works well, smaller may work)
+Change the value of JAVA_ARGS="-Xmx<mem_size>m" in /etc/default/jenkins to a value greater than 1024 (4096 works well, smaller may work).
 
 Please review the LICENSE and README files for additional details on copyrights, etc. Certain portions of the QARK application contain code which is currently being patented, so please consult a project owner (Anthony Trummer, Tushar Dalvi and/or LinkedIn, Inc.) prior to re-using any of the custom code or concepts.
 
