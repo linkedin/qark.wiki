@@ -91,7 +91,7 @@ If you chose the APK option, you will next be presented with options to either s
 # Viewing the Attack Surface
 Once the APK has been examined, you should see and option to view the AndroidManifest.xml. This is simply provided for convenience, to allow manual inspect, all found issues will be reported on the next screen.
 
-#Static Code Analysis
+# Static Code Analysis
 After the AndroidManifest.xml file is parsed, the decompilers run. QARK will show status bars for each of the decompilers. If you one is stalled for too long, or you're just too impatient, you can press C to continue as-is, but we recommend allowing time for at least 2 of the decompilers to finish. Once QARK finishes decompiling, it will show statistics on how many files were corrupted and how many were recovered. Press Enter to continue.
 
 At this point, QARK will automatically parse all the Java files which are directly exposed via configurations in the AndroidManifest.xml file. It is looking for ways a malicious application could communicate with yours to either extract information, injection malicious payloads or invoke sensitive APIs to abuse your apps' functionality.
