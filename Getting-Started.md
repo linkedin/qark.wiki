@@ -1,7 +1,7 @@
-#Quick start
+# Quick start
 If you're impatient, simply download QARK, then run python qark.py from a computer using Python 2.x.
 
-#Getting started
+# Getting started
 We have tried our best to make QARK as simple to use as possible. In case you're having any issues, the following walkthrough should resolve any questions you have.
 
 First and foremost, the only prerequisite is having Python 2.x installed, which we will not cover here.
@@ -141,7 +141,7 @@ Please remove any previous installations of QARK's exploit APK, ensure your devi
 ```
 If anything fails with the installation, you should be able to find the exploit APK here: /qark/build/QARK/app/build/outputs/apk/app-debug.apk
 
-#Exploit APK
+# Exploit APK
 The exploit APK has several components:
 
 1. File browser - Allows for browsing of the device file system. Currently this does not make use of root permissions, since we're primarily concerned with protecting non-rooted devices. We may expand this capability in the near future.
