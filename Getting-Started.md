@@ -98,7 +98,7 @@ At this point, QARK will automatically parse all the Java files which are direct
 
 Next, QARK will run several modules specifically designed to perform several specific vulnerability checks.
 
-#Vulnerability Modules
+# Vulnerability Modules
 Included in these are:
 * Reviewing all WebView configurations for potential issues
 * Searching for all Broadcast Intents sent
