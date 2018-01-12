@@ -117,7 +117,7 @@ Included in these are:
 * Locating content providers for manual review
 * Locating use of grantUriPermissions which allows access to any Content Provider path
 
-#Exploitation
+# Exploitation
 Once the scanning completes, you will be presented with an exploit menu to attempt verification of found issues, whenever it is possible.
 ```
 For the potential vulnerabilities, do you want to:
